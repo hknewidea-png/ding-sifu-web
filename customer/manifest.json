@@ -4,7 +4,7 @@
     "start_url": ".",
     "display": "standalone",
     "background_color": "#F2F4F5",
-    "theme_color": "#7B5B48",
+    "theme_color": "#1E2022",
     "description": "Ding — 香港裝修維修配對平台：影相出 job，AI 即配已驗證師傅。",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
