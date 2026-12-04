@@ -90672,11 +90672,18 @@ Z(){return new A.azX(new A.Xv(null))}}
 A.azX.prototype={
 az(){this.aK()
 this.d.Dt()},
-aiS(a,b){var s,r=null,q=this.a.c,p=A.q(a),o=A.q(a).p3.gi2(),n=A.bG(a,B.cN,t.n).w,m=b?new A.b("legal-header-"+q.a,t.O):r,l=A.a([],t.p),k=A.b2k(a)
-if(k!=null&&k.h5())l.push(B.FQ)
-s=b?new A.b("legal-title-"+q.a,t.O):r
-l.push(A.av(new A.C(B.h6,A.c(q.b,s,2,B.ds,r,!0,o,r,r,r),r),1))
-return new A.eR(p.fx,!0,new A.C(new A.a6(4,4+n.r.b,16,12),A.a8(l,B.m,r,B.e,B.f,0,r),r),m)},
+aiS(a,b){var s,r,q,p,o,n=null,m=this.a.c,l=A.q(a),k=A.q(a).p3.gi2(),j=A.q(a).ok.z,i=j==null,h=i?n:j.r
+if(h==null)h=14
+i=i?n:j.as
+if(i==null)i=1.45
+s=A.bG(a,B.cN,t.n).w
+r=b?new A.b("legal-header-"+m.a,t.O):n
+q=A.a([],t.p)
+p=A.b2k(a)
+if(p!=null&&p.h5())q.push(B.FQ)
+o=b?new A.b("legal-title-"+m.a,t.O):n
+q.push(A.av(new A.C(B.h6,A.c(m.b,o,2,B.ds,n,!0,k,n,n,n),n),1))
+return new A.eR(l.fx,!0,new A.C(new A.a6(4,4+s.r.b,16,h*i),A.a8(q,B.m,n,B.e,B.f,0,n),n),r)},
 A(a){var s,r,q,p,o,n,m,l,k=this,j=null,i=k.a.c,h=A.q(a),g=i.a,f=t.O,e=k.aiS(a,!0),d=A.oR(a).a1X(A.ee([B.bT,B.e3,B.d0,B.d1],t.Au)),c=t.p,b=A.a([],c)
 for(s=i.c,r=s.length,q=0;q<s.length;s.length===r||(0,A.A)(s),++q){p=s[q]
 o=A.a([],c)
