@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DING 客戶支援（Support）</title>
+  <style>
+  body { margin: 0; background: #f6f3ee; color: #1c1915; font-family: "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", sans-serif; line-height: 1.7; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.6rem; line-height: 1.35; }
+  h2 { font-size: 1.15rem; margin-top: 1.6rem; }
+  a { color: #8a4b08; }
+  nav { display: flex; flex-wrap: wrap; gap: 16px; margin: 12px 0 24px; }
+  .meta { color: #5c564e; }
+</style>
+</head>
+<body>
+<main>
+  <nav id="legal-nav">
+    <a data-legal="privacy">私隱政策</a>
+    <a data-legal="terms">服務條款</a>
+    <a data-legal="delete-account">刪除帳戶</a>
+    <a data-legal="support">客戶支援</a>
+    <a data-legal="contact">聯絡我們</a>
+  </nav>
+  <script>
+    (function () {
+      var parts = location.pathname.split('/').filter(Boolean);
+      var root = '/';
+      if (parts.length && parts[0] !== 'privacy' && parts[0] !== 'terms' && parts[0] !== 'delete-account' && parts[0] !== 'support' && parts[0] !== 'contact' && parts[0] !== 'customer') {
+        root = '/' + parts[0] + '/';
+      }
+      var prefix = root + (parts.indexOf('customer') >= 0 ? 'customer/' : '');
+      document.querySelectorAll('[data-legal]').forEach(function (a) {
+        a.setAttribute('href', prefix + a.getAttribute('data-legal'));
+      });
+    })();
+  </script>
+  <h1>DING 客戶支援（Support）</h1>
+  <p class="meta">營運主體：New Star Energy Limited（新煋能源有限公司）</p>
+  <p class="meta">最後更新日期：2026年12月24日</p>
+  <p>歡迎使用 DING 香港生活平台（客戶版及商戶版 DING PRO）。如你在使用裝修及維修報價配對、家俬安裝預約、物流集運與中港運輸追蹤或帳戶認證過程中遇到任何疑問，請參考以下支援途徑。</p>
+  <h2>一、常見支援項目</h2>
+  <p>1. 帳戶登入與安全：首次註冊需以手提電話驗證碼確認，其後可透過密碼或生物特徵登入。如需永久刪除帳戶，請參閱上方「刪除帳戶」指南。</p>
+  <p>2. 報價與收費查詢：裝修及維修、家俬安裝平台服務費已鎖定為成交額 3%（最低 HK$18，大型工程封頂 HK$20,000），由師傅承擔，客戶無需另付平台費。其他未鎖定類別之平台佣金及支付／渠道手續費均為尚未公布／待另行鎖定。</p>
+  <p>3. 商戶開舖與文件核實：商戶提交之香港身份證、自拍、商業登記及保險證明由平台團隊人工審核。文件未齊前不會自動公開上架。</p>
+  <p>4. 訂單與爭議協助：請先在應用程式內「訊息」或「帳戶 → 常見問題／線上客服」聯絡，以便快速核對訂單編號與紀錄。</p>
+  <h2>二、電郵支援</h2>
+  <p>如無法登入應用程式，請直接電郵至我們的客戶支援團隊，並附上你的註冊手提電話尾號及相關訂單編號（如有）：</p>
+  <p>• 聯絡電郵：<a href="mailto:KL@nsenergy.com.hk">KL@nsenergy.com.hk</a></p>
+  <p>• 通訊地址：元朗合益路96號凱旋樓地下D舖（FLAT D, G/F, Hoi Shuen Building, 96 Hop Yick Road, Yuen Long, Hong Kong）</p>
+</main>
+</body>
+</html>
